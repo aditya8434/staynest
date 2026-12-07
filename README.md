@@ -2,6 +2,8 @@
 
 StayNest is a full-stack web application for listing, discovering, and reviewing rental properties. It features user authentication, property listings with geolocation, image uploads, and a review system.
 
+**Live Demo:** [Explore StayNest](https://staynest-xaag.onrender.com)
+
 ## Features
 
 - User authentication (sign up, login, logout)
@@ -15,7 +17,7 @@ StayNest is a full-stack web application for listing, discovering, and reviewing
 ## Tech Stack
 
 - **Backend:** Node.js, Express.js, MongoDB, Mongoose
-- **Frontend:** EJS, Bootstrap (assumed from class usage)
+- **Frontend:** EJS, Bootstrap
 - **Authentication:** Passport.js (Local Strategy)
 - **Geocoding:** Mapbox SDK
 - **Image Uploads:** Multer, Cloudinary
@@ -26,7 +28,7 @@ StayNest is a full-stack web application for listing, discovering, and reviewing
 
 1. **Clone the repository:**
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/aditya8434/staynest.git
    cd StayNest
    ```
 
