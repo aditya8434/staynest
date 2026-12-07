@@ -3,6 +3,16 @@
 StayNest is a full-stack web application for listing, discovering, and reviewing rental properties. It features user authentication, property listings with geolocation, image uploads, and a review system.
 
 **Live Demo:** [Explore StayNest](https://staynest-xaag.onrender.com)
+## Screenshots
+
+### Homepage
+![StayNest Homepage](screenshots/staynest-home.png)
+
+### Property Details
+![Property Details](screenshots/staynest-details.png)
+
+### Interactive Map
+![Property Location Map](screenshots/staynest-map.png)
 
 ## Features
 
